@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps for artists</title>
+<style>
+:root{--bg:#F5F6F4;--card:#fff;--ink:#1A1D1B;--mute:#5E6661;--a:#4F7A5B}
+@media (prefers-color-scheme:dark){:root{--bg:#141615;--card:#1E2120;--ink:#ECEFED;--mute:#A0A8A3}}
+@media (prefers-color-scheme:dark){a{filter:brightness(1.6)}a.app{filter:none}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,"Hiragino Sans",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 80px}img.icon{width:72px;height:72px;border-radius:16px;display:block}
+h1{font-size:30px;margin:14px 0 4px}h2{font-size:20px;margin:0 0 8px}h3{font-size:16px;margin:18px 0 4px}
+.lead,.mute{color:var(--mute)}.lead{margin:0 0 20px}.mute{font-size:14px}
+section{background:var(--card);border-radius:18px;padding:22px;margin-top:16px}p,li{margin:4px 0}.en{margin-top:28px}
+nav a{margin-right:16px;font-size:14px}a{color:var(--a)}a.app{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink)}
+</style>
+</head>
+<body>
+<main>
+<h1>Apps for artists</h1>
+<p class="lead">絵を描く人のための iPhone アプリ</p>
+<section><a class="app" href="lucidaar/"><img class="icon" src="lucidaar/icon.png" alt=""><span><b>LucidaAR</b><br><span class="mute">紙に参考画像を重ねて、なぞって描くカメラルシダ<br>A camera lucida that lays a reference image over your paper</span></span></a></section>
+<section><a class="app" href="framelens/"><img class="icon" src="framelens/icon.png" alt=""><span><b>FrameLens</b><br><span class="mute">構図・明暗・パースを見ながら撮る、絵描きのためのカメラ<br>A camera for artists: composition, values and perspective</span></span></a></section>
+<section><a class="app" href="poseblock/"><img class="icon" src="poseblock/icon.png" alt=""><span><b>PoseBlock</b><br><span class="mute">写真のポーズから、骨格・頭身・重心を読み解く<br>Read the skeleton, proportions and balance of a pose from a photo</span></span></a></section>
+
+</main>
+</body>
+</html>
